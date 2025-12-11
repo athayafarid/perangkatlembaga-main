@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.admin.app')
 @section('title', 'Data Perangkat Desa')
 
 @section('content')
@@ -6,7 +6,7 @@
     <div class="card shadow border-0">
         <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
             <h4 class="mb-0"><i class="bi bi-person-badge"></i> Data Perangkat Desa</h4>
-            <a href="{{ route('perangkat.create') }}" class="btn btn-light btn-sm">
+            <a href="{{ route('perangkat_desa.create') }}" class="btn btn-light btn-sm">
                 <i class="bi bi-plus-circle"></i> Tambah
             </a>
         </div>
@@ -40,7 +40,7 @@
                         <td>{{ $p->periode_mulai }} - {{ $p->periode_selesai }}</td>
                         <td>{{ $p->keterangan ?? '-' }}</td>
                         <td>
-                            <a href="{{ route('perangkat.edit', $p->perangkat_id) }}" class="btn btn-warning btn-sm"><i class="bi bi-pencil"></i></a>
+                            <a href="{{ route('perangkat_desa.edit', $p->perangkat_id) }}" class="btn btn-warning btn-sm"><i class="bi bi-pencil"></i></a>
                             <form action="{{ route('perangkat.destroy', $p->perangkat_id) }}" method="POST" class="d-inline" onsubmit="return confirm('Hapus data ini?')">
                                 @csrf @method('DELETE')
                                 <button class="btn btn-danger btn-sm"><i class="bi bi-trash"></i></button>

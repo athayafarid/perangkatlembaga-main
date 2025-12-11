@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.admin.app')
 @section('title', 'Tambah Perangkat Desa')
 
 @section('content')
@@ -6,11 +6,11 @@
     <div class="card card-form">
         <div class="card-header bg-success text-white d-flex justify-content-between align-items-center">
             <h4 class="mb-0"><i class="bi bi-plus-circle"></i> Tambah Perangkat Desa</h4>
-            <a href="{{ route('perangkat.index') }}" class="btn btn-light btn-sm"><i class="bi bi-arrow-left"></i> Kembali</a>
+            <a href="{{ route('perangkat_desa.index') }}" class="btn btn-light btn-sm"><i class="bi bi-arrow-left"></i> Kembali</a>
         </div>
 
         <div class="card-body">
-            <form action="{{ route('perangkat.update', $data->perangkat_id) }}" method="POST" enctype="multipart/form-data">
+            <form action="{{ route('perangkat_desa.update', $data->perangkat_id) }}" method="POST" enctype="multipart/form-data">
                 @csrf @method('PUT')
                 <div class="row g-3">
                     <div class="col-md-6">

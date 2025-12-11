@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.admin.app')
 
 @section('title', 'Data Lembaga Desa')
 
@@ -8,7 +8,7 @@
         <div class="card-header text-white" style="background:#6f42c1;">
             <div class="d-flex justify-content-between align-items-center">
                 <h4 class="mb-0"><i class="bi bi-building"></i> Data Lembaga Desa</h4>
-                <a href="{{ route('lembaga.create') }}" class="btn btn-light btn-sm"><i class="bi bi-plus"></i> Tambah</a>
+                <a href="{{ route('lembaga_desa.create') }}" class="btn btn-light btn-sm"><i class="bi bi-plus"></i> Tambah</a>
             </div>
         </div>
         <div class="card-body">

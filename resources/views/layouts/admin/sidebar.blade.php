@@ -19,10 +19,34 @@
                         <label>Fitur Utama</label>
                         <i class="ti ti-dashboard"></i>
                     </li>
+                      <li class="pc-item">
+                        <a href="{{ route('rw.index') }}" class="pc-link">
+                            <span class="pc-micon"><i class="ti ti-plant-2"></i></span>
+                            <span class="pc-mtext">Data Rw</span>
+                        </a>
+                    </li>
+                      <li class="pc-item">
+                        <a href="{{ route('rt.index') }}" class="pc-link">
+                            <span class="pc-micon"><i class="ti ti-plant-2"></i></span>
+                            <span class="pc-mtext">Data Rt</span>
+                        </a>
+                    </li>
+                         <li class="pc-item">
+                        <a href="{{ route('perangkat_desa.index') }}" class="pc-link">
+                            <span class="pc-micon"><i class="ti ti-typography"></i></span>
+                            <span class="pc-mtext">Data Perangkat</span>
+                        </a>
+                    </li>
+                        <li class="pc-item">
+                        <a href="{{ route('lembaga_desa.index') }}" class="pc-link">
+                            <span class="pc-micon"><i class="ti ti-typography"></i></span>
+                            <span class="pc-mtext">Lembaga</span>
+                        </a>
+                    </li>
                     <li class="pc-item">
                         <a href="{{ route('warga.index') }}" class="pc-link">
                             <span class="pc-micon"><i class="ti ti-typography"></i></span>
-                            <span class="pc-mtext">Datay Warga</span>
+                            <span class="pc-mtext">Data Warga</span>
                         </a>
                     </li>
                     <li class="pc-item">
